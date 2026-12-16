@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CSS Demonstration | CET138</title><link rel="stylesheet" href="css/style.css"><style>
+.css-demo-card { max-width: 720px; margin: auto; padding: clamp(18px,4vw,38px); background: linear-gradient(135deg,#fff,#edf5ff); border: 1px solid #d8e5f5; border-radius: 22px; box-shadow: 0 18px 45px rgba(20,55,95,.10); }
+.css-demo-card h2 { color: #173b65; }
+.css-demo-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 22px; }
+.css-demo-item { padding: 18px; border-radius: 13px; background: white; border: 1px solid #e0e8f2; }
+.css-demo-item strong { display: block; color: #2864dc; }
+@media(max-width:560px) { .css-demo-grid { grid-template-columns: 1fr; } .css-demo-card { border-radius: 12px; } }
+</style></head>
+<body><header class="demo-hero"><div class="container"><a class="demo-back" href="index.html">← Back to portfolio</a><p class="eyebrow mt-4">CSS · EXAMPLE</p><h1>Styling and responsive design</h1><p>Resize the browser window to see the two-column feature area change into one column on a small screen.</p></div></header>
+<main class="demo-main"><div class="container"><div class="css-demo-card"><span class="mini-label">CSS DEMONSTRATION</span><h2 class="mt-2">A styled information card</h2><p>CSS controls the colours, spacing, border, rounded corners, typography and layout of this card.</p><div class="css-demo-grid"><div class="css-demo-item"><strong>Spacing</strong><span>Padding creates space inside each item.</span></div><div class="css-demo-item"><strong>Layout</strong><span>CSS Grid places items in responsive columns.</span></div><div class="css-demo-item"><strong>Colour</strong><span>Background and text colours support visual hierarchy.</span></div><div class="css-demo-item"><strong>Media query</strong><span>The layout changes when the screen becomes narrow.</span></div></div></div><div class="demo-box mt-4"><h3 class="h5">What to test</h3><p class="mb-0">Use the browser's responsive design mode or make the window narrower. At 560 pixels or less, the grid changes from two columns to one. This is an example of a CSS media query.</p></div></div></main></body></html>

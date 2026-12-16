@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CET138 Full Stack Development ePortfolio demonstrating full stack development, HTML, CSS, Bootstrap and JavaScript.">
+  <title>CET138 ePortfolio | Sudhan Chapagain Chhetri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">SC<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#fullstack">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="#css">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bootstrap">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="#javascript">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-8 hero-copy">
+          <p class="hero-intro">Hello, I'm <strong>Sudhan Chapagain Chhetri</strong></p>
+          <h1>Building for the web,<br><span>from front to back.</span></h1>
+          <p class="hero-lead">I am a student exploring full stack development and the technologies behind modern web applications. This Portfolio presents my understanding of HTML, CSS, Bootstrap, JavaScript and how these technologies work together, supported by practical examples.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-light btn-lg rounded-pill px-4" href="#fullstack">Explore portfolio <span aria-hidden="true">↘</span></a>
+            <a class="btn btn-outline-light btn-lg rounded-pill px-4" href="javascript.html">Try an example</a>
+          </div>
+        </div>
+        <div class="col-lg-4 hero-photo-column">
+          <div class="hero-photo-frame">
+            <img src="images/sudhan-profile.webp" alt="Portrait of Sudhan Chapagain Chhetri">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+  </header>
+
+  <main>
+    <section class="intro-strip">
+      <div class="container">
+        </div>
+    </section>
+
+    <section class="content-section" id="fullstack">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">01 / OVERVIEW</span>
+          <h2>What is Full Stack Development?</h2>
+          <p>Understanding how the different parts of a web application work together.</p>
+        </div>
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-7">
+            <h3>One application, several connected layers</h3>
+            <p>Full stack development is the process of building and maintaining both the front end and the back end of a web application. The <strong>front end</strong> is the part that a user sees and interacts with in a browser. It commonly uses HTML to structure content, CSS to control appearance and JavaScript to add interaction.</p>
+            <p>The <strong>back end</strong> runs on a server. It receives requests from the front end, applies application rules, communicates with data storage and sends a response. A back end can be created with technologies such as Node.js, Python, PHP or Java. A <strong>database</strong> stores information so that it can be retrieved and updated when needed.</p>
+            <p>A full stack developer understands how these layers communicate and how to build a feature across them. For example, an online booking feature may display a form in the browser, validate the information, send it to a server, save the booking in a database and return a confirmation to the user.</p>
+            <h3 class="mt-4">Typical request and response process</h3>
+            <ol class="process-list">
+              <li><strong>User action:</strong> A visitor submits a booking form.</li>
+              <li><strong>Front end:</strong> The browser checks the input and sends a request.</li>
+              <li><strong>Back end:</strong> The server validates the request and applies business rules.</li>
+              <li><strong>Database:</strong> The server stores or retrieves the booking information.</li>
+              <li><strong>Response:</strong> The server returns a result and the front end displays feedback.</li>
+            </ol>
+          </div>
+          <div class="col-lg-5">
+            <div class="architecture-card">
+              <p class="mini-label">HOW THE LAYERS CONNECT</p>
+              <div class="layer layer-front"><span>01</span><div><strong>Front end</strong><small>HTML · CSS · JavaScript</small></div></div>
+              <div class="connector">↕ HTTP requests and responses</div>
+              <div class="layer layer-back"><span>02</span><div><strong>Back end</strong><small>Server · Application logic · API</small></div></div>
+              <div class="connector">↕ Database queries</div>
+              <div class="layer layer-data"><span>03</span><div><strong>Database</strong><small>Users · Products · Bookings</small></div></div>
+              <p class="architecture-note">The browser, server and database have different responsibilities, but they work together to provide one service.</p>
+            </div>
+          </div>
+        </div>
+        <div class="example-panel mt-4">
+          <div>
+            <span class="mini-label">PRACTICAL DEMONSTRATION</span>
+            <h3>Example: an online booking feature</h3>
+            <p>A booking form is a useful example of full stack thinking. The form is the front-end interface. A server would check availability and validate the booking. A database would store the booking record. This portfolio demonstrates the browser-side form and validation; it does not connect to a real server or database.</p>
+          </div>
+          <a class="text-link" href="fullstack.html">Open the booking example ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-tint" id="html">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">02 / STRUCTURE</span>
+          <h2>HTML</h2>
+          <p>Creating meaningful structure and content for web pages.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <h3>What HTML does</h3>
+            <p>HTML stands for <strong>HyperText Markup Language</strong>. It is the standard markup language used to describe the structure and meaning of content on a web page. HTML uses elements, usually written with an opening tag, content and a closing tag. For example, <code>&lt;h1&gt;My heading&lt;/h1&gt;</code> identifies the main heading.</p>
+            <p>HTML elements can represent headings, paragraphs, links, images, lists, tables, forms and many other types of content. Attributes provide extra information. For example, the <code>href</code> attribute sets the destination of a link, while <code>alt</code> provides alternative text for an image.</p>
+            <p>Semantic elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> and <code>&lt;footer&gt;</code> describe the purpose of different page areas. Good semantic structure can improve accessibility, maintainability and search-engine understanding.</p>
+            <h3 class="mt-4">Important HTML practices</h3>
+            <ul class="check-list">
+              <li>Use a correct document structure, including a doctype, head and body.</li>
+              <li>Choose headings in a logical order instead of using them only for size.</li>
+              <li>Add descriptive alternative text to meaningful images.</li>
+              <li>Connect form labels to their inputs and use suitable input types.</li>
+              <li>Use semantic elements when they describe the content accurately.</li>
+            </ul>
+          </div>
+          <div class="col-lg-5">
+            <div class="code-card">
+              <div class="code-top"><span>HTML STRUCTURE</span><span class="code-dots">● ● ●</span></div>
+              <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;My page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+      &lt;h1&gt;Welcome&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;p&gt;Hello, web!&lt;/p&gt;
+      &lt;a href="about.html"&gt;
+        About me
+      &lt;/a&gt;
+    &lt;/main&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+              <p class="code-caption">This example creates a page title, a main heading, a paragraph and a link.</p>
+            </div>
+          </div>
+        </div>
+        <div class="example-panel mt-4">
+          <div><span class="mini-label">WORKING EXAMPLE</span><h3>A semantic HTML profile card</h3><p>The example uses a heading, paragraph, list and link. It also demonstrates how a browser interprets HTML elements as structured content.</p></div>
+          <a class="text-link" href="html.html">Open HTML demonstration ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="css">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">03 / PRESENTATION</span>
+          <h2>CSS</h2>
+          <p>Controlling layout, colour, typography and responsive design.</p>
+        </div>
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-7">
+            <h3>What CSS does</h3>
+            <p>CSS stands for <strong>Cascading Style Sheets</strong>. It controls how HTML content looks on screen or other media. HTML provides the structure, while CSS defines visual presentation such as colours, fonts, spacing, borders, alignment and layout.</p>
+            <p>A CSS rule contains a selector and a declaration block. The selector identifies the element to style, and declarations contain property-value pairs. For example, <code>p { color: navy; }</code> selects paragraphs and sets their text colour to navy.</p>
+            <p>The cascade determines which styles apply when more than one rule targets the same element. The browser considers factors such as origin, importance, specificity and source order. CSS can be added inline, inside a <code>&lt;style&gt;</code> element or in an external stylesheet. External CSS is often useful because it keeps presentation separate from page content and can be reused across multiple pages.</p>
+            <h3 class="mt-4">Responsive design</h3>
+            <p>Responsive design allows a page to adapt to different screen sizes. Flexible layouts, relative units and media queries help content remain readable on phones, tablets and desktops. The box model is also important: every element has content, padding, border and margin. Understanding it helps developers control spacing and sizing accurately.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="code-card">
+              <div class="code-top"><span>CSS RULES</span><span class="code-dots">● ● ●</span></div>
+              <pre><code>.profile-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px
+    rgba(20, 40, 70, .10);
+}
+
+.profile-card h2 {
+  color: #173b65;
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 16px;
+  }
+}</code></pre>
+              <p class="code-caption">The class selector styles a card. The media query changes its padding on smaller screens.</p>
+            </div>
+          </div>
+        </div>
+        <div class="example-panel mt-4">
+          <div><span class="mini-label">WORKING EXAMPLE</span><h3>CSS styling and responsive layout</h3><p>Open the example to see the same HTML content styled with an external CSS file. Resize the browser to observe the layout adapting to a narrower screen.</p></div>
+          <a class="text-link" href="css.html">Open CSS demonstration ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-tint" id="bootstrap">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">04 / FRAMEWORK</span>
+          <h2>Bootstrap Framework</h2>
+          <p>Building responsive interfaces more efficiently with reusable components.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <h3>What Bootstrap is</h3>
+            <p>Bootstrap is a front-end framework that provides ready-made CSS styles, a responsive grid system and interactive components. It helps developers build consistent layouts without writing every style from the beginning. Bootstrap is commonly included through a content delivery network (CDN) or installed as project files.</p>
+            <p>Its grid system uses containers, rows and columns. The layout can change at different breakpoints, allowing developers to create designs that work on different screen sizes. Bootstrap also includes utility classes for spacing, colours, display, alignment and typography.</p>
+            <p>Components such as navigation bars, buttons, cards, alerts, modals and accordions can speed up interface development. Some interactive components use Bootstrap's JavaScript bundle. Developers should still understand the HTML, CSS and JavaScript behind the framework and should customise components when a project needs a different design.</p>
+            <h3 class="mt-4">Advantages and considerations</h3>
+            <ul class="check-list">
+              <li><strong>Faster development:</strong> reusable classes and components reduce repetitive work.</li>
+              <li><strong>Responsive layouts:</strong> the grid and breakpoints support different screen sizes.</li>
+              <li><strong>Consistency:</strong> common components follow a shared design system.</li>
+              <li><strong>Trade-off:</strong> default styles can make websites look similar unless developers customise them.</li>
+              <li><strong>Good practice:</strong> include only the components and styles needed, and check accessibility and mobile behaviour.</li>
+            </ul>
+          </div>
+          <div class="col-lg-5">
+            <div class="framework-card">
+              <span class="bootstrap-mark">B</span>
+              <h3>Bootstrap 5.3</h3>
+              <p>This portfolio uses Bootstrap's responsive navbar, grid layout, buttons and spacing utilities alongside custom CSS.</p>
+              <div class="framework-tags"><span>.container</span><span>.row</span><span>.col-lg-6</span><span>.btn</span><span>.navbar</span></div>
+              <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener noreferrer" class="text-link">Official Bootstrap documentation ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="example-panel mt-4">
+          <div><span class="mini-label">WORKING EXAMPLE</span><h3>Bootstrap grid and components</h3><p>The example uses a Bootstrap container, responsive columns, cards, buttons and an alert. Resize the page to see the columns stack on smaller screens.</p></div>
+          <a class="text-link" href="bootstrap.html">Open Bootstrap demonstration ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="javascript">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">05 / INTERACTION</span>
+          <h2>JavaScript</h2>
+          <p>Making web pages respond to user actions and changing information.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <h3>What JavaScript does</h3>
+            <p>JavaScript is a programming language widely used to add behaviour to web pages. In a browser, it can respond to events, read and change HTML content, update CSS classes, validate form input and communicate with web services. HTML provides structure, CSS controls presentation and JavaScript adds behaviour.</p>
+            <p>JavaScript uses variables to store values, data types to represent information, operators to perform calculations and conditions to make decisions. Functions group reusable instructions. Arrays store ordered collections, while objects represent related information using properties and values.</p>
+            <p>The Document Object Model (DOM) represents a web page as a tree of objects. JavaScript can select an element and update it. Event listeners allow code to run when a user clicks a button, submits a form or performs another action. Modern JavaScript also supports asynchronous operations, including requests to APIs, using promises and <code>async</code>/<code>await</code>.</p>
+            <h3 class="mt-4">Validation and security</h3>
+            <p>Client-side validation can give users quick feedback, but it is not a replacement for server-side validation. Users can bypass browser checks, so a real application must validate important data again on the server. Developers should also avoid inserting untrusted text as HTML and should handle errors clearly.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="code-card">
+              <div class="code-top"><span>JAVASCRIPT EVENT</span><span class="code-dots">● ● ●</span></div>
+              <pre><code>const button =
+  document.querySelector("#helloButton");
+
+button.addEventListener("click", () => {
+  document.querySelector("#message")
+    .textContent = "Hello, visitor!";
+});</code></pre>
+              <p class="code-caption">The event listener waits for a click and then changes the text of an element on the page.</p>
+            </div>
+          </div>
+        </div>
+        <div class="example-panel mt-4">
+          <div><span class="mini-label">INTERACTIVE EXAMPLE</span><h3>JavaScript mini application</h3><p>Try a live word counter and a simple task list. These demonstrate DOM updates, event handling, functions, arrays and basic input checking.</p></div>
+          <a class="text-link" href="javascript.html">Open JavaScript demonstration ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-dark" id="reflection">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <span class="section-number">LEARNING REFLECTION</span>
+          <h2>How the technologies work together</h2>
+          <p>Each technology has a different role, but effective web development depends on combining them.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="reflection-card"><span>01</span><h3>Structure</h3><p>HTML organises information into meaningful elements so that browsers and users can understand the content.</p></div></div>
+          <div class="col-md-4"><div class="reflection-card"><span>02</span><h3>Presentation</h3><p>CSS and Bootstrap help create a clear, consistent interface that can adapt to different devices.</p></div></div>
+          <div class="col-md-4"><div class="reflection-card"><span>03</span><h3>Behaviour</h3><p>JavaScript responds to actions and updates the page. A back end and database can extend the application beyond the browser.</p></div></div>
+        </div>
+        <p class="reflection-end">Through these examples, I have demonstrated how the main front-end technologies are used and how they fit into the wider full stack development process. I also understand that a working production application needs suitable server-side logic, data storage, testing and security.</p>
+      </div>
+    </section>
+
+    <section class="content-section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><h2>Thank you for viewing my portfolio.</h2></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between gap-2"><span>© 2026 Sudhan Chapagain Chhetri</span></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
